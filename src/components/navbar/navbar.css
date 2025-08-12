@@ -1,0 +1,112 @@
+/* Main fixed navbar */
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 60px;
+  background-color: #17a2b8; /* Solid info color */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 40px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Logo styling */
+.logo-cont {
+  font-size: 24px;
+  font-weight: bold;
+  color: white;
+  position: relative;
+  left: 10px;
+}
+
+/* Links container */
+.links-cont {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+}
+
+/* Link list */
+.link-list-cont {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  gap: 30px;
+}
+
+/* Navigation buttons */
+.navabarBtn {
+  color: white;
+  font-size: 18px;
+  cursor: pointer;
+  position: relative;
+  padding: 10px;
+  transition: color 0.3s ease;
+}
+
+/* Underline on hover */
+.navabarBtn::after {
+  content: "";
+  position: absolute;
+  bottom: 5px;
+  left: 0;
+  width: 0%;
+  height: 3px;
+  background-color: white;
+  transition: width 0.3s ease;
+}
+
+.navabarBtn:hover::after {
+  width: 100%;
+}
+
+/* User image and dropdown */
+.user-cont {
+  position: relative;
+  display: flex;
+  align-items: center;
+  right: 40px;
+}
+
+.user-img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  object-fit: cover;
+  cursor: pointer;
+  margin-left: 20px;
+}
+
+/* Dropdown menu */
+.dropdown-menu {
+  position: absolute;
+  top: 60px;
+  right: 0;
+  min-width: 150px;
+  background-color: #fff;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  z-index: 1001;
+  padding: 0;
+}
+
+.dropdown-item {
+  padding: 10px;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  list-style: none;
+}
+
+.dropdown-item:hover {
+  background-color: #f1f1f1;
+}
+
+.dropdown-toggle::after {
+  display: none;
+}
